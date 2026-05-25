@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Altíssimo Imóveis — Imobiliária de alto padrão em Curitiba. Residências exclusivas, penthouses e casas de luxo no Batel, Ecoville e Seminário.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Altíssimo Imóveis | Alto Padrão em Curitiba">
+  <meta property="og:description" content="Residências exclusivas para quem vive acima do comum.">
+  <meta property="og:type" content="website">
+  <title>Altíssimo Imóveis | Alto Padrão em Curitiba</title>
+
+  <!-- Preload crítico -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap"></noscript>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-text">Altíssimo</span>
+      <span class="nav__logo-sub">Imóveis</span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Menu principal">
+      <a href="index.html" class="nav__link active">Início</a>
+      <a href="sobre.html" class="nav__link">Sobre Nós</a>
+      <a href="contato.html" class="nav__link">Contato</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__bg">
+        <img
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E"
+          data-src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80&auto=format&fit=crop"
+          alt="Residência de luxo em Curitiba"
+          class="hero__img lazy"
+          width="1600" height="900"
+          fetchpriority="high">
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">Curitiba · Alto Padrão</p>
+        <h1 class="hero__title reveal">
+          Viver acima<br><em>do comum</em>
+        </h1>
+        <p class="hero__sub reveal">Residências exclusivas para quem sabe o valor do extraordinário.</p>
+        <a href="contato.html" class="btn btn--light reveal">Agende uma visita</a>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-line"></span>
+        <span class="hero__scroll-text">Role</span>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="stats">
+      <div class="container stats__grid">
+        <div class="stat reveal">
+          <span class="stat__num" data-target="320">0</span>
+          <span class="stat__label">Imóveis negociados</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num" data-target="18">0</span>
+          <span class="stat__label">Anos de mercado</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num" data-target="98">0</span>
+          <span class="stat__label">% de satisfação</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num" data-target="12">0</span>
+          <span class="stat__label">Bairros atendidos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE RECORTE -->
+    <section class="about-strip">
+      <div class="container about-strip__inner">
+        <div class="about-strip__img-wrap reveal">
+          <img
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E"
+            data-src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=900&q=80&auto=format&fit=crop"
+            alt="Interior de apartamento de luxo"
+            class="about-strip__img lazy"
+            width="900" height="1100">
+        </div>
+        <div class="about-strip__text">
+          <p class="label reveal">Quem somos</p>
+          <h2 class="h2 reveal">Curadoria<br><em>imobiliária</em><br>de alto nível</h2>
+          <p class="body-text reveal">Fundada em 2006 no coração de Curitiba, a Altíssimo Imóveis nasceu com a missão de conectar pessoas extraordinárias a espaços extraordinários. Somos especialistas nos bairros mais valorizados da capital paranaense.</p>
+          <a href="sobre.html" class="btn btn--dark reveal">Conheça nossa história</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTAQUES -->
+    <section class="listings">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label">Portfólio</p>
+          <h2 class="h2">Imóveis em<br><em>destaque</em></h2>
+        </div>
+        <div class="listings__grid">
+
+          <article class="card reveal">
+            <div class="card__img-wrap">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E"
+                data-src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=75&auto=format&fit=crop"
+                alt="Penthouse Batel"
+                class="card__img lazy" width="800" height="600">
+              <span class="card__badge">Exclusivo</span>
+            </div>
+            <div class="card__body">
+              <p class="card__loc">Batel, Curitiba</p>
+              <h3 class="card__title">Penthouse Vista 360°</h3>
+              <p class="card__detail">4 suítes · 380 m² · 4 vagas</p>
+              <p class="card__price">R$ 4.800.000</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__img-wrap">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E"
+                data-src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=75&auto=format&fit=crop"
+                alt="Casa Ecoville"
+                class="card__img lazy" width="800" height="600">
+              <span class="card__badge">Novo</span>
+            </div>
+            <div class="card__body">
+              <p class="card__loc">Ecoville, Curitiba</p>
+              <h3 class="card__title">Casa Contemporânea com Piscina</h3>
+              <p class="card__detail">5 suítes · 520 m² · Piscina aquecida</p>
+              <p class="card__price">R$ 6.200.000</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__img-wrap">
+              <img
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E"
+                data-src="https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?w=800&q=75&auto=format&fit=crop"
+                alt="Apartamento Seminário"
+                class="card__img lazy" width="800" height="600">
+            </div>
+            <div class="card__body">
+              <p class="card__loc">Seminário, Curitiba</p>
+              <h3 class="card__title">Alto do Seminário — Cobertura</h3>
+              <p class="card__detail">3 suítes · 240 m² · Terraço gourmet</p>
+              <p class="card__price">R$ 2.950.000</p>
+            </div>
+          </article>
+
+        </div>
+        <div class="listings__cta reveal">
+          <a href="contato.html" class="btn btn--dark">Ver todos os imóveis</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAIRROS -->
+    <section class="neighborhoods">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label">Onde atuamos</p>
+          <h2 class="h2">Os bairros mais<br><em>desejados</em> de Curitiba</h2>
+        </div>
+        <div class="neighborhoods__list reveal">
+          <div class="nb">Batel</div>
+          <div class="nb">Ecoville</div>
+          <div class="nb">Seminário</div>
+          <div class="nb">Água Verde</div>
+          <div class="nb">Bigorrilho</div>
+          <div class="nb">Jardim Social</div>
+          <div class="nb">Santa Felicidade</div>
+          <div class="nb">Alto da XV</div>
+          <div class="nb">Ahú</div>
+          <div class="nb">Mercês</div>
+          <div class="nb">Champagnat</div>
+          <div class="nb">Cabral</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="label">Depoimentos</p>
+          <h2 class="h2">O que nossos<br><em>clientes</em> dizem</h2>
+        </div>
+        <div class="testimonials__grid">
+          <blockquote class="tcard reveal">
+            <p class="tcard__text">"A equipe da Altíssimo entendeu exatamente o que precisávamos. Em menos de 60 dias encontramos nossa casa dos sonhos no Ecoville. Experiência impecável do início ao fim."</p>
+            <footer class="tcard__footer">
+              <strong>Ricardo Monteiro</strong>
+              <span>CEO · Grupo Monteiro & Filhos</span>
+            </footer>
+          </blockquote>
+          <blockquote class="tcard reveal">
+            <p class="tcard__text">"Profissionalismo raro no mercado imobiliário. Venderam meu apartamento no Batel em 3 semanas pelo valor que pedi. Recomendo sem hesitar."</p>
+            <footer class="tcard__footer">
+              <strong>Dra. Isabela Ferraz</strong>
+              <span>Cardiologista · HC Curitiba</span>
+            </footer>
+          </blockquote>
+          <blockquote class="tcard reveal">
+            <p class="tcard__text">"Atenção personalizada que você não encontra em nenhuma grande plataforma. Senti que minha busca era a prioridade deles. Resultado: penthouse perfeita no Champagnat."</p>
+            <footer class="tcard__footer">
+              <strong>Felipe &amp; Camila Duarte</strong>
+              <span>Empresários</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-band">
+      <div class="container cta-band__inner reveal">
+        <h2 class="h2">Pronto para encontrar<br>o <em>imóvel ideal</em>?</h2>
+        <p class="body-text">Nossa equipe está à disposição para guiá-lo em cada etapa.</p>
+        <a href="contato.html" class="btn btn--light">Falar com um especialista</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo-text">Altíssimo</span>
+        <span class="nav__logo-sub">Imóveis</span>
+        <p>CRECI-PR 12.847-J<br>Alto padrão em Curitiba desde 2006.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Links do rodapé">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre Nós</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+      <address class="footer__contact">
+        <p>Rua Comendador Araújo, 450, 12º andar<br>Batel · Curitiba · PR · 80420-000</p>
+        <p><a href="tel:+554132560000">(41) 3256-0000</a></p>
+        <p><a href="mailto:contato@altissimoimoveis.com.br">contato@altissimoimoveis.com.br</a></p>
+      </address>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> Altíssimo Imóveis. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
